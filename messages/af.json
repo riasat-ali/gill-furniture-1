@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "title": "Gill Furniture | Pasgemaakte Meubels in Johannesburg",
+    "description": "Gill Furniture ontwerp en bou kombuiskaste, hangkaste, TV-kaste en pasgemaakte meubels in Kew, Johannesburg. Vra 'n kwotasie op WhatsApp."
+  },
+  "nav": {
+    "home": "Tuis",
+    "catalogue": "Katalogus",
+    "customFurniture": "Pasgemaakte Meubels",
+    "gallery": "Galery",
+    "about": "Oor Ons",
+    "contact": "Kontak"
+  },
+  "common": {
+    "whatsappUs": "WhatsApp Ons",
+    "call": "Skakel",
+    "viewAll": "Bekyk almal",
+    "enquireWhatsapp": "Vra Navraag op WhatsApp",
+    "moreIn": "Meer in {category}",
+    "fullGallery": "Volledige galery",
+    "allCategories": "Alle kategorieë"
+  },
+  "categories": {
+    "kitchenCabinets": {
+      "name": "Kombuiskaste",
+      "description": "Ingeboude kombuiskaste gebou volgens jou uitleg en afwerking."
+    },
+    "wardrobes": {
+      "name": "Hangkaste",
+      "description": "Ingeboude en vrystaande hangkaste, volgens grootte van die kamer."
+    },
+    "tvUnits": {
+      "name": "TV-kaste",
+      "description": "Muurgemonteerde en vloerstaande media-eenhede."
+    },
+    "customFurniture": {
+      "name": "Pasgemaakte Meubels",
+      "description": "Pasgemaakte stukke ontwerp volgens jou vereistes."
+    }
+  },
+  "home": {
+    "heroEyebrow": "Kew, Johannesburg",
+    "heroHeading": "Meubels gebou tot op die millimeter, nie die uitstalvloer nie.",
+    "heroBody": "Kombuiskaste, hangkaste en slaapkamermeubels ontwerp volgens jou ruimte en pasgemaak gebou. Stuur 'n foto van jou kamer op WhatsApp en ons kwoteer jou direk.",
+    "heroCtaQuote": "Kry 'n Kwotasie op WhatsApp",
+    "heroCtaBrowse": "Blaai deur Katalogus",
+    "trust1": "Kontant met aflewering beskikbaar",
+    "trust2": "Gebou volgens jou afmetings",
+    "trust3": "Twee WhatsApp-lyne, regte antwoorde",
+    "trust4": "Slegs die amptelike Gill Furniture-webwerf",
+    "categoriesEyebrow": "Wat ons bou",
+    "categoriesHeading": "Die katalogus",
+    "customEyebrow": "Pasgemaak",
+    "customHeading": "Het jy iets spesifieks in gedagte? Ons bou dit van voor af.",
+    "customBody": "Vertel ons van die kamer, die grootte, en die voorkoms wat jy wil hê. Ons kom terug met 'n ontwerp en 'n prys voordat enigiets gesny word.",
+    "customCta": "Hoe pasgemaakte bestellings werk",
+    "featuredEyebrow": "'n Paar stukke",
+    "featuredHeading": "Onlangs gebou",
+    "galleryEyebrow": "Voltooide werk",
+    "galleryHeading": "Vanuit die werkswinkel",
+    "moreOnTiktok": "Meer op TikTok"
+  },
+  "cataloguePage": {
+    "eyebrow": "Katalogus",
+    "heading": "Blaai volgens kamer",
+    "body": "Elke stuk word pasgemaak gebou in ons Kew-werkswinkel. Maak 'n kategorie oop om voorbeelde te sien, of stuur ons jou afmetings direk op WhatsApp."
+  },
+  "categoryPage": {
+    "eyebrow": "Katalogus",
+    "emptyText": "Ons bou hierdie pasgemaak en hou nog nie 'n vaste katalogus hier nie — stuur ons jou vereistes op WhatsApp en ons kwoteer jou direk.",
+    "askWhatsapp": "Vra op WhatsApp"
+  },
+  "productPage": {
+    "dimensions": "Afmetings",
+    "codNote": "Kontant met aflewering beskikbaar. Aflewering en installasie word apart gekwoteer volgens jou area."
+  },
+  "customFurniturePage": {
+    "heroEyebrow": "Pasgemaak",
+    "heroHeading": "Meubels ontwerp volgens jou ruimte, nie andersom nie.",
+    "heroBody": "As niks in die katalogus presies in jou kamer pas nie, ontwerp en bou ons dit van voor af — kaste, hangkaste, TV-kaste of enigiets daartussen.",
+    "heroCta": "Begin 'n Pasgemaakte Navraag",
+    "stepsEyebrow": "Hoe dit werk",
+    "stepsHeading": "Vier stappe, van begin tot einde",
+    "step1Title": "Stuur ons jou ruimte",
+    "step1Body": "'n Paar foto's en growwe afmetings op WhatsApp is genoeg om te begin. Vertel ons van die kamer en wat jy nodig het.",
+    "step2Title": "Ons kom terug met 'n plan",
+    "step2Body": "Jy kry 'n uitleg, afwerkingsopsies en 'n prys voordat enigiets gebou word — geen verrassings sodra werk begin nie.",
+    "step3Title": "Ons bou dit in Kew",
+    "step3Body": "Elke stuk word in ons werkswinkel gemaak volgens die presiese afmetings ooreengekom, nie aangepas van 'n standaardgrootte nie.",
+    "step4Title": "Aflewering en installasie",
+    "step4Body": "Ons lewer en pas die voltooide stuk. Kontant met aflewering is beskikbaar by afhaal of aflewering.",
+    "ctaHeading": "Het jy 'n kamer in gedagte? Stuur ons 'n foto."
+  },
+  "galleryPage": {
+    "eyebrow": "Voltooide werk",
+    "heading": "Vanuit die werkswinkel",
+    "body": "'n Keuse van voltooide installasies uit Gill Furniture se werkswinkel.",
+    "moreOnTiktok": "Meer op TikTok"
+  },
+  "aboutPage": {
+    "eyebrow": "Oor Gill Furniture",
+    "heading": "Gebou in Kew, gemonteer regoor Johannesburg.",
+    "body1": "Gill Furniture maak kombuiskaste, hangkaste en slaapkamermeubels op bestelling — elke stuk gemeet en gebou vir die kamer waarin dit gaan, nie aangepas van 'n vaste grootte nie.",
+    "body2": "Ons werk direk met kliënte oor WhatsApp vanaf die eerste foto van 'n kamer tot by aflewering, en bied kontant met aflewering vir voltooide bestellings.",
+    "cta": "Gesels met ons op WhatsApp"
+  },
+  "contactPage": {
+    "eyebrow": "Kontak ons",
+    "heading": "Kontak Gill Furniture",
+    "body": "Die vinnigste manier om 'n kwotasie te kry is WhatsApp — stuur 'n foto van jou ruimte en ons kom terug met opsies.",
+    "sales": "Verkope",
+    "enquiries": "Navrae",
+    "email": "E-pos",
+    "sendEmail": "Stuur 'n e-pos",
+    "location": "Ligging",
+    "locationNote": "Presiese adres en kaart beskikbaar op aanvraag — stuur ons jou area op WhatsApp en ons bevestig aflewering."
+  },
+  "footer": {
+    "tagline": "Pasgemaakte meubels gebou in Kew, Johannesburg. Vra 'n kwotasie op WhatsApp, kontant met aflewering beskikbaar.",
+    "tiktokLink": "op TikTok",
+    "catalogueHeading": "Katalogus",
+    "siteHeading": "Webwerf",
+    "contactHeading": "Kontak",
+    "copyright": "Gill Furniture. Dit is die enigste amptelike Gill Furniture-webwerf — pasop vir kopieer-rekeninge.",
+    "codNote": "Kontant met aflewering beskikbaar"
+  },
+  "products": {
+    "redGlossKitchenUnit": {
+      "name": "Rooi Blink Kombuis-eenheid",
+      "price": "R 1,900",
+      "dimensions": "Kompakte opstelling — vra ons vir presiese grootte",
+      "description": "'n Gedurfde rooi blink kombuisopstelling met 'n ingeboude wynrak en sagte-sluit deure. Soos gebou getoon — grootte kan aangepas word by jou kombuis."
+    },
+    "greyGlossKitchenRange": {
+      "name": "Grys Blink Kombuisreeks",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Volledige grys blink kombuis met marmerlyk-werksoppervlaktes, 'n ingeboude wynrak en 'n glasdeur-vertoonkas."
+    },
+    "lightOakKitchenUnits": {
+      "name": "Ligte Eikehout Kombuiseenhede",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "Ligte eikehout-afwerking kaste met 'n donker werksoppervlak en 'n ingeboude wynrak, afgewerk met dun handvatsels."
+    },
+    "matteBlackKitchenRange": {
+      "name": "Mat Swart Kombuisreeks",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Mat swart kombuisopstelling met gemengde-toon boonste kaste en 'n ingeboude wynrak, vir 'n gedurfde eietydse voorkoms."
+    },
+    "taupeKitchenPantrySet": {
+      "name": "Taupe Kombuis-spens Stel",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Gespieëlde paar hoë spens-eenhede met muurkaste en laai-banke, in 'n sagte taupe-afwerking."
+    },
+    "whiteKitchenPantryUnit": {
+      "name": "Wit Kombuis-spenskas",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Hoë wit spenskas met verstelbare rakke, saam met 'n muureenheid, wynrak en laaitoonbank."
+    },
+    "creamKitchenUnit": {
+      "name": "Roomkleurige Kombuiseenheid",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Roomkleurige kombuiseenheid met hoë stoorspasie, muurkaste en 'n laaibank, afgewerk met swart handvatsels."
+    },
+    "fiveDoorWardrobe": {
+      "name": "Vyfdeur-hangkas met Laaie",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gemaak om vloer-tot-plafon te pas",
+      "description": "'n Breë vyfdeur-hangkas met twee ingeboude laaie, afgewerk in 'n sagte taupe-toon met verchroomde handvatsels."
+    },
+    "marbleSlatTvUnit": {
+      "name": "Marmer & Houtlat TV-kas",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Swewende TV-kas teen 'n donker marmerpaneel met warm houtlat-omraming en agtergrondverligting."
+    },
+    "woodSlatFloatingTvUnit": {
+      "name": "Houtlat Swewende TV-kas",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Swewende swart TV-konsole onder 'n volledige houtlat-kenmerkmuur met weggesteekte agtergrondverligting."
+    },
+    "marbleTvWallLed": {
+      "name": "Marmer TV-muur met LED-aksent",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Marmerpaneel TV-muur met blou LED-randverligting en 'n swewende wit kas daaronder."
+    },
+    "greySlatMarbleTvUnit": {
+      "name": "Grys Lat & Marmer TV-kas",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Marmer kenmerkpaneel geflankeer deur grys houtlat-bekleding, met 'n swewende grys kas daaronder."
+    },
+    "bedroomWoodSlatTvUnit": {
+      "name": "Slaapkamer Houtlat TV-kas",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Warm houtlat- en marmer TV-muur gebou vir 'n hoofslaapkamer, met 'n swewende beige kas daaronder."
+    },
+    "customShelving": {
+      "name": "Voorbeeld van Pasgemaakte Kombuis",
+      "price": "Vra vir 'n kwotasie",
+      "dimensions": "Ontwerp rondom jou ruimte",
+      "description": "'n Volledig pasgemaakte kombuis- en kas-uitleg gebou volgens 'n kliënt se vereistes — elke pasgemaakte bestelling begin met 'n foto van jou ruimte en 'n gesprek oor wat jy nodig het."
+    },
+    "mochaWrappedKitchenSet": {
+      "name": "Mocha Kombuisstel (Gereed vir Aflewering)",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Sagte mocha-toon kombuisopstelling met 'n wynrak en goudkleurige handvatsels, vars van die lyn af en toegedraai gereed vir aflewering."
+    },
+    "creamPantryKitchenSet": {
+      "name": "Roomkleurige Spens-kombuisstel",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Roomkleurige kombuisstel met 'n hoë spenskas, muureenhede en 'n laaitoonbank, afgewerk met dun swart handvatsels."
+    },
+    "whitePantryWineRackKitchen": {
+      "name": "Wit Spens-kombuis met Wynrak",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Hoë wit spenskas saam met 'n muureenheid, ingeboude wynrak en 'n laaitoonbank."
+    },
+    "whitePantryOpenShelfKitchen": {
+      "name": "Wit Spens-kombuis met Oop Rakke",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Wit kombuisstel wat 'n spenskas met rakke, 'n wynrak-muureenheid en oop vertoonrakke kombineer."
+    },
+    "mirroredTaupeKitchenSuite": {
+      "name": "Gespieëlde Taupe Kombuissuite",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Volledige gespieëlde kombuissuite in taupe, met passende muurkaste, hoë eenhede en laai-banke aan weerskante."
+    },
+    "matteBlackKitchenOpenShelving": {
+      "name": "Mat Swart Kombuis met Oop Rakke",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Groot mat swart kombuisopstelling met 'n mengsel van oop en toe stoorspasie, 'n ingeboude wynrak en 'n glaslyk-werksoppervlak."
+    },
+    "lightOakWideKitchenRun": {
+      "name": "Ligte Eikehout Breë Kombuisopstelling",
+      "price": "Prys volgens grootte",
+      "dimensions": "Gebou volgens jou kombuis se afmetings",
+      "description": "'n Breë ligte eikehout-kombuisopstelling met hoë eenhede aan beide ente, 'n wynrak en 'n donker werksoppervlak."
+    },
+    "marbleSlatTvConceptAngle": {
+      "name": "Marmer & Lat TV-muur Konsep",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Marmerpaneel TV-muur geflankeer deur houtkleurige latte, met 'n swewende grys kas daaronder — 'n gewilde beginuitleg vir pasgemaakte TV-mure."
+    },
+    "marbleSlatTvConceptSymmetric": {
+      "name": "Simmetriese Marmer TV-muur",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Simmetriese marmer- en lat-TV-muurontwerp met 'n swewende kas daaronder, gebou vir 'n gesentreerde kameruitleg."
+    },
+    "waterfallTvOpenShelfUnit": {
+      "name": "Marmer TV-muur met Oop Rakke",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Blou LED-verligte marmer TV-muur saam met oop vertoonrakke en 'n swewende wit mediakonsole."
+    },
+    "woodPanelSlatTvConsole": {
+      "name": "Houtpaneel & Lat TV-konsole",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Warm houtpaneel TV-muur met latbekleding en agtergrondverligting, bo 'n lang swewende swart konsole."
+    },
+    "darkMarbleSlatTvBalcony": {
+      "name": "Donker Marmer & Houtlat TV-muur",
+      "price": "Prys volgens grootte",
+      "dimensions": "Volgens jou muur en TV se grootte",
+      "description": "'n Donker marmer kenmerkpaneel omraam met warm houtlatte en agtergrondverligting, saam met 'n swewende grys konsole."
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "title": "Gill Furniture | Amafenisha Enziwe Ngokwezifiso eGoli",
+    "description": "I-Gill Furniture yenza namakhabethe ekhishini, amawodrophu, amayunithi e-TV kanye namafenisha enziwe ngokwezifiso eKew, eGoli. Buza ngentengo nge-WhatsApp."
+  },
+  "nav": {
+    "home": "Ekhaya",
+    "catalogue": "Ikhathalogu",
+    "customFurniture": "Amafenisha Ezifiso",
+    "gallery": "Igalari",
+    "about": "Mayelana Nathi",
+    "contact": "Xhumana"
+  },
+  "common": {
+    "whatsappUs": "Sithumele I-WhatsApp",
+    "call": "Shayela",
+    "viewAll": "Buka konke",
+    "enquireWhatsapp": "Buza nge-WhatsApp",
+    "moreIn": "Okwengeziwe ku-{category}",
+    "fullGallery": "Igalari egcwele",
+    "allCategories": "Zonke izigaba"
+  },
+  "categories": {
+    "kitchenCabinets": {
+      "name": "Amakhabethe Ekhishini",
+      "description": "Amayunithi ekhishini afakwa ngokwesakhiwo sakho nokuphothulwa kwawo."
+    },
+    "wardrobes": {
+      "name": "Amawodrophu",
+      "description": "Amawodrophu afakiwe nama-freestanding, ngosayizi wegumbi."
+    },
+    "tvUnits": {
+      "name": "Amayunithi e-TV",
+      "description": "Amayunithi emidiya afakwa odongeni noma asemhlabathini."
+    },
+    "customFurniture": {
+      "name": "Amafenisha Ezifiso",
+      "description": "Izinto ezenziwe ngokwesifiso sakho."
+    }
+  },
+  "home": {
+    "heroEyebrow": "Kew, eGoli",
+    "heroHeading": "Amafenisha akhiwe ngokunemba, hhayi ngendlela yasesitolo.",
+    "heroBody": "Amakhabethe ekhishini, amawodrophu namafenisha ekamelweni lokulala akhelwe indawo yakho futhi enziwe ngokwesifiso. Thumela isithombe segumbi lakho nge-WhatsApp size sikunikeze intengo ngokushesha.",
+    "heroCtaQuote": "Thola Intengo nge-WhatsApp",
+    "heroCtaBrowse": "Buka Ikhathalogu",
+    "trust1": "Ukukhokha ngemali uma kulethwa kuyatholakala",
+    "trust2": "Kwakhiwe ngokwezilinganiso zakho",
+    "trust3": "Izinombolo ezimbili ze-WhatsApp, izimpendulo zangempela",
+    "trust4": "Yiwebhusayithi kuphela esemthethweni ye-Gill Furniture",
+    "categoriesEyebrow": "Esikwakhayo",
+    "categoriesHeading": "Ikhathalogu",
+    "customEyebrow": "Okwenziwe ngokwesifiso",
+    "customHeading": "Ukhona okuthile okucabangela? Siyakwakha kusukela ekuqaleni.",
+    "customBody": "Sitshele ngegumbi, usayizi, nokubukeka okufunayo. Sizobuya nomklamo nentengo ngaphambi kokuba kusikwe noma yini.",
+    "customCta": "Indlela ama-oda ezifiso asebenza ngayo",
+    "featuredEyebrow": "Ezinye izinto",
+    "featuredHeading": "Okusanda kwakhiwa",
+    "galleryEyebrow": "Umsebenzi Oqediwe",
+    "galleryHeading": "Kusuka ewekhishini",
+    "moreOnTiktok": "Okwengeziwe ku-TikTok"
+  },
+  "cataloguePage": {
+    "eyebrow": "Ikhathalogu",
+    "heading": "Buka ngegumbi",
+    "body": "Yonke into yakhiwa ngokwesifiso ewekhishini lethu eKew. Vula isigaba ukuze ubone izibonelo, noma usithumele izilinganiso zakho ngqo nge-WhatsApp."
+  },
+  "categoryPage": {
+    "eyebrow": "Ikhathalogu",
+    "emptyText": "Sakha lokhu ngokwesifiso futhi asikagcini ikhathalogu eqondile lapha okwamanje — sithumele isicelo sakho nge-WhatsApp size sikunikeze intengo ngokushesha.",
+    "askWhatsapp": "Buza nge-WhatsApp"
+  },
+  "productPage": {
+    "dimensions": "Izilinganiso",
+    "codNote": "Ukukhokha ngemali uma kulethwa kuyatholakala. Ukulethwa nokufakwa kubalwa ngokwehlukene ngokusekelwe endaweni yakho."
+  },
+  "customFurniturePage": {
+    "heroEyebrow": "Okwenziwe ngokwesifiso",
+    "heroHeading": "Amafenisha akhelwe indawo yakho, hhayi ngokuphambene.",
+    "heroBody": "Uma kungekho lutho ekhathalogini olulingana negumbi lakho ngokunembile, siyakuklama futhi sikwakhe kusukela ekuqaleni — amakhabethe, amawodrophu, amayunithi e-TV noma noma yini phakathi kwalokho.",
+    "heroCta": "Qala Isicelo Sesifiso",
+    "stepsEyebrow": "Indlela okusebenza ngayo",
+    "stepsHeading": "Izinyathelo ezine, kusukela ekuqaleni kuya ekugcineni",
+    "step1Title": "Sithumele indawo yakho",
+    "step1Body": "Izithombe ezimbalwa nezilinganiso ezilinganiselwe nge-WhatsApp kwanele ukuqala. Sitshele ngegumbi nalokho okudingayo.",
+    "step2Title": "Sibuya nohlelo",
+    "step2Body": "Uzothola isakhiwo, izinketho zokuphothulwa nentengo ngaphambi kokuba kwakhiwe noma yini — akukho ukumangala uma umsebenzi usuqalile.",
+    "step3Title": "Siyakwakha eKew",
+    "step3Body": "Yonke into yenziwa ewekhishini lethu ngokwezilinganiso ezivunyelwene ngazo, hhayi zilungiselwa usayizi ojwayelekile.",
+    "step4Title": "Ukulethwa nokufakwa",
+    "step4Body": "Siyaletha futhi sifake into esiqediwe. Ukukhokha ngemali uma kulethwa kuyatholakala uma kuthathwa noma kulethwa.",
+    "ctaHeading": "Ukhona igumbi ocabangela lona? Sithumele isithombe."
+  },
+  "galleryPage": {
+    "eyebrow": "Umsebenzi Oqediwe",
+    "heading": "Kusuka ewekhishini",
+    "body": "Ukukhethwa kwemisebenzi eqediwe evela ewekhishini le-Gill Furniture.",
+    "moreOnTiktok": "Okwengeziwe ku-TikTok"
+  },
+  "aboutPage": {
+    "eyebrow": "Mayelana ne-Gill Furniture",
+    "heading": "Yakhiwe eKew, ifakwe kulo lonke iGoli.",
+    "body1": "I-Gill Furniture yenza amakhabethe ekhishini, amawodrophu namafenisha ekamelweni lokulala ngokwesifiso — yonke into ilinganiswe futhi yakhelwe igumbi eya kulo, hhayi ilungiselwe usayizi oqondile.",
+    "body2": "Sisebenza ngqo namakhasimende nge-WhatsApp kusukela esithombeni sokuqala segumbi kuya ekulethweni, futhi sinikeza ukukhokha ngemali uma kulethwa ama-oda aqediwe.",
+    "cta": "Khuluma nathi nge-WhatsApp"
+  },
+  "contactPage": {
+    "eyebrow": "Xhumana nathi",
+    "heading": "Xhumana ne-Gill Furniture",
+    "body": "Indlela esheshayo yokuthola intengo yi-WhatsApp — thumela isithombe sendawo yakho futhi sizobuya nezinketho.",
+    "sales": "Ukuthengisa",
+    "enquiries": "Imibuzo",
+    "email": "I-imeyili",
+    "sendEmail": "Thumela i-imeyili",
+    "location": "Indawo",
+    "locationNote": "Ikheli eliqondile nemephu kuyatholakala uma kuceliwe — sithumele indawo yakho nge-WhatsApp size siqinisekise ukulethwa."
+  },
+  "footer": {
+    "tagline": "Amafenisha enziwe ngokwesifiso, akhiwe eKew, eGoli. Buza intengo nge-WhatsApp, ukukhokha ngemali uma kulethwa kuyatholakala.",
+    "tiktokLink": "ku-TikTok",
+    "catalogueHeading": "Ikhathalogu",
+    "siteHeading": "Isayithi",
+    "contactHeading": "Xhumana",
+    "copyright": "Gill Furniture. Le yiwebhusayithi kuphela esemthethweni ye-Gill Furniture — qaphela ama-akhawunti okulingisa.",
+    "codNote": "Ukukhokha ngemali uma kulethwa kuyatholakala"
+  },
+  "products": {
+    "redGlossKitchenUnit": {
+      "name": "Iyunithi Yekhishini Ebomvu Ecwebezelayo",
+      "price": "R 1,900",
+      "dimensions": "Uhlelo oluncane — sicele izilinganiso eziqondile",
+      "description": "Uhlelo lwekhishini olubomvu olucwebezelayo olunendawo yokugcina iwayini efakiwe neminyango engavaleki ngamandla. Kukhonjiswa njengoba yakhiwe — usayizi ungalungiswa ukuze uhambisane nekhishini lakho."
+    },
+    "greyGlossKitchenRange": {
+      "name": "Uhlu Lwekhishini Olumpunga Olucwebezelayo",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Ikhishini eliphelele elimpunga elicwebezelayo elinamathebula abukeka njengelithombo, indawo yokugcina iwayini efakiwe kanye nekhabethe lokubonisa elinemnyango wengilazi."
+    },
+    "lightOakKitchenUnits": {
+      "name": "Amayunithi Ekhishini Ombala Wesihlahla Esikhanyayo",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Amakhabethe ombala wesihlahla esikhanyayo anethebula elimnyama nendawo yokugcina iwayini efakiwe, ephothulwe ngezibambo ezincane."
+    },
+    "matteBlackKitchenRange": {
+      "name": "Uhlu Lwekhishini Olumnyama Olungacwebezeli",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Uhlelo lwekhishini olumnyama olungacwebezeli olunamakhabethe angaphezulu enemibala exubile nendawo yokugcina iwayini efakiwe, ukuze kube nesimo esihlukile."
+    },
+    "taupeKitchenPantrySet": {
+      "name": "Iseti Yesipenisi Sekhishini Elimpunga",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Amabhange amabili afanayo amayunithi asesipenisi amade anamakhabethe odonga namadrowa amaningi, ngombala olimpunga othambile."
+    },
+    "whiteKitchenPantryUnit": {
+      "name": "Iyunithi Yesipenisi Sekhishini Emhlophe",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Ikhabethe lesipenisi elimhlophe elide elinamashalofu angalungiswa, kanye neyunithi yodonga, indawo yokugcina iwayini kanye nethebula elinamadrowa."
+    },
+    "creamKitchenUnit": {
+      "name": "Iyunithi Yekhishini Embala Wekhrimu",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Iyunithi yekhishini embala wekhrimu enendawo yokugcina ende, amakhabethe odonga namadrowa amaningi, aphothulwe ngezibambo ezimnyama."
+    },
+    "fiveDoorWardrobe": {
+      "name": "Iwodrophu Enemiyango Emihlanu Enamadrowa",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yenziwe ukuze ilingane kusukela phansi kuya ophahleni",
+      "description": "Iwodrophu ebanzi enemiyango emihlanu enamadrowa amabili afakiwe, ephothulwe ngombala olimpunga othambile enezibambo ze-chrome."
+    },
+    "marbleSlatTvUnit": {
+      "name": "Iyunithi ye-TV Yethombo Nezinti Zesihlahla",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Iyunithi ye-TV entantayo phambi kwephaneli lethombo elimnyama enezinti zesihlahla ezifudumele nokukhanya ngemuva."
+    },
+    "woodSlatFloatingTvUnit": {
+      "name": "Iyunithi ye-TV Entantayo Yezinti Zesihlahla",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Ikhonsoli ye-TV emnyama entantayo ngaphansi kodonga oluphelele lwezinti zesihlahla olunokukhanya okufihliwe ngemuva."
+    },
+    "marbleTvWallLed": {
+      "name": "Udonga lwe-TV Lwethombo Olune-LED",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Udonga lwe-TV lwephaneli lethombo olunokukhanya kwe-LED oluluhlaza nekhabethe elimhlophe elintantayo ngezansi."
+    },
+    "greySlatMarbleTvUnit": {
+      "name": "Iyunithi ye-TV Yezinti Ezimpunga Nethombo",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Iphaneli lethombo elizungezwe izinti ezimpunga zesihlahla, elinekhabethe elimpunga elintantayo ngezansi."
+    },
+    "bedroomWoodSlatTvUnit": {
+      "name": "Iyunithi ye-TV Yekamelo Lokulala Yezinti Zesihlahla",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Udonga lwe-TV oluzinti zesihlahla ezifudumele nethombo olwakhelwe ikamelo elikhulu lokulala, elinekhabethe elinsundu elintantayo ngezansi."
+    },
+    "customShelving": {
+      "name": "Isibonelo Sekhishini Elenziwe Ngokwesifiso",
+      "price": "Buza intengo",
+      "dimensions": "Iklanywe ngokwendawo yakho",
+      "description": "Uhlelo lwekhishini namakhabethe olwenziwe ngokuphelele ngokwesifiso lokhasimende — wonke ama-oda ezifiso aqala ngesithombe sendawo yakho nengxoxo ngaloko okudingayo."
+    },
+    "mochaWrappedKitchenSet": {
+      "name": "Iseti Yekhishini Embala We-mocha (Ilungele Ukulethwa)",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Uhlelo lwekhishini olumbala we-mocha othambile olunendawo yokugcina iwayini nezibambo ezimbala ligolide, ebonisiwe isanda kwakhiwa futhi isongwe ilungele ukulethwa."
+    },
+    "creamPantryKitchenSet": {
+      "name": "Iseti Yekhishini Yesipenisi Embala Wekhrimu",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Iseti yekhishini embala wekhrimu enekhabethe lesipenisi elide, amayunithi odonga nethebula elinamadrowa, aphothulwe ngezibambo ezimnyama ezincane."
+    },
+    "whitePantryWineRackKitchen": {
+      "name": "Ikhishini Lesipenisi Elimhlophe Elinendawo Yewayini",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Ikhabethe lesipenisi elimhlophe elide elihlanganiswe neyunithi yodonga, indawo yokugcina iwayini efakiwe kanye nethebula elinamadrowa."
+    },
+    "whitePantryOpenShelfKitchen": {
+      "name": "Ikhishini Lesipenisi Elimhlophe Elinamashalofu Avulekile",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Iseti yekhishini emhlophe ehlanganisa ikhabethe lesipenisi elinamashalofu, iyunithi yodonga enendawo yewayini namashalofu okubonisa avulekile."
+    },
+    "mirroredTaupeKitchenSuite": {
+      "name": "Isuite Yekhishini Elimpunga Elifanayo",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Isuite yekhishini ephelele efanayo embala olimpunga, enamakhabethe odonga afanayo, amayunithi amade namabhange amadrowa nxazombili."
+    },
+    "matteBlackKitchenOpenShelving": {
+      "name": "Ikhishini Elimnyama Elingacwebezeli Elinamashalofu Avulekile",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Uhlelo lwekhishini olukhulu olumnyama olungacwebezeli oluxube indawo yokugcina evulekile nevaliwe, indawo yewayini efakiwe kanye nethebula elibukeka njengengilazi."
+    },
+    "lightOakWideKitchenRun": {
+      "name": "Uhlelo Lwekhishini Olubanzi Ombala Wesihlahla Esikhanyayo",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Yakhelwe izilinganiso zekhishini lakho",
+      "description": "Uhlelo lwekhishini olubanzi ombala wesihlahla esikhanyayo olunamayunithi amade nxazombili, indawo yewayini kanye nethebula elimnyama."
+    },
+    "marbleSlatTvConceptAngle": {
+      "name": "Umqondo Wodonga lwe-TV Lwethombo Nezinti",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Udonga lwe-TV lwephaneli lethombo oluzungezwe izinti ezombala wesihlahla, elinekhabethe elimpunga elintantayo ngezansi — uhlelo oluthandwayo lokuqala lezindonga ze-TV ezenziwe ngokwesifiso."
+    },
+    "marbleSlatTvConceptSymmetric": {
+      "name": "Udonga lwe-TV Lwethombo Olulinganayo",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Umklamo wodonga lwe-TV lwethombo nezinti olulinganayo elinekhabethe elintantayo ngezansi, olwakhelwe uhlelo lwegumbi oluphakathi."
+    },
+    "waterfallTvOpenShelfUnit": {
+      "name": "Udonga lwe-TV Lwethombo Elinamashalofu Avulekile",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Udonga lwe-TV lwethombo olunokukhanya kwe-LED oluluhlaza oluhlanganiswe namashalofu okubonisa avulekile nekhonsoli yemidiya emhlophe entantayo."
+    },
+    "woodPanelSlatTvConsole": {
+      "name": "Ikhonsoli ye-TV Yephaneli Nezinti Zesihlahla",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Udonga lwe-TV lwephaneli lesihlahla elifudumele elinezinti nokukhanya ngemuva, ngenhla kwekhonsoli emnyama entantayo ende."
+    },
+    "darkMarbleSlatTvBalcony": {
+      "name": "Udonga lwe-TV Lwethombo Elimnyama Nezinti Zesihlahla",
+      "price": "Intengo ngokwosayizi",
+      "dimensions": "Ngokosayizi wodonga lwakho ne-TV",
+      "description": "Iphaneli lethombo elimnyama elizungezwe izinti zesihlahla ezifudumele nokukhanya ngemuva, elihlanganiswe nekhonsoli empunga entantayo."
+    }
+  }
+}

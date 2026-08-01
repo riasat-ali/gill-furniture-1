@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "title": "Gill Furniture | Custom-Made Furniture in Johannesburg",
+    "description": "Gill Furniture designs and builds kitchen cabinets, wardrobes, TV units and custom furniture in Kew, Johannesburg. Enquire on WhatsApp for a quote."
+  },
+  "nav": {
+    "home": "Home",
+    "catalogue": "Catalogue",
+    "customFurniture": "Custom Furniture",
+    "gallery": "Gallery",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "common": {
+    "whatsappUs": "WhatsApp Us",
+    "call": "Call",
+    "viewAll": "View all",
+    "enquireWhatsapp": "Enquire on WhatsApp",
+    "moreIn": "More in {category}",
+    "fullGallery": "Full gallery",
+    "allCategories": "All categories"
+  },
+  "categories": {
+    "kitchenCabinets": {
+      "name": "Kitchen Cabinets",
+      "description": "Fitted kitchen units built to your layout and finish."
+    },
+    "wardrobes": {
+      "name": "Wardrobes",
+      "description": "Built-in and freestanding wardrobes, sized to the room."
+    },
+    "tvUnits": {
+      "name": "TV Units",
+      "description": "Wall-mounted and floor-standing media units."
+    },
+    "customFurniture": {
+      "name": "Custom Furniture",
+      "description": "Made-to-order pieces designed around your brief."
+    }
+  },
+  "home": {
+    "heroEyebrow": "Kew, Johannesburg",
+    "heroHeading": "Furniture built to the millimetre, not the showroom floor.",
+    "heroBody": "Kitchen cabinets, wardrobes and bedroom furniture designed around your space and made to order. Send a photo of your room on WhatsApp and we'll quote you directly.",
+    "heroCtaQuote": "Get a Quote on WhatsApp",
+    "heroCtaBrowse": "Browse Catalogue",
+    "trust1": "Cash on delivery available",
+    "trust2": "Made to your measurements",
+    "trust3": "Two WhatsApp lines, real replies",
+    "trust4": "Only official Gill Furniture site",
+    "categoriesEyebrow": "What we build",
+    "categoriesHeading": "The catalogue",
+    "customEyebrow": "Made to order",
+    "customHeading": "Have something specific in mind? We build it from scratch.",
+    "customBody": "Tell us the room, the size, and the look you want. We'll come back with a design and a price before anything is cut.",
+    "customCta": "How custom orders work",
+    "featuredEyebrow": "A few pieces",
+    "featuredHeading": "Recently built",
+    "galleryEyebrow": "Completed work",
+    "galleryHeading": "From the workshop",
+    "moreOnTiktok": "More on TikTok"
+  },
+  "cataloguePage": {
+    "eyebrow": "Catalogue",
+    "heading": "Browse by room",
+    "body": "Every piece is built to order in our Kew workshop. Open a category to see examples, or send us your measurements directly on WhatsApp."
+  },
+  "categoryPage": {
+    "eyebrow": "Catalogue",
+    "emptyText": "We build these to order and don't keep a fixed catalogue here yet — send us your brief on WhatsApp and we'll quote you directly.",
+    "askWhatsapp": "Ask on WhatsApp"
+  },
+  "productPage": {
+    "dimensions": "Dimensions",
+    "codNote": "Cash on delivery available. Delivery and installation quoted separately based on your area."
+  },
+  "customFurniturePage": {
+    "heroEyebrow": "Made to order",
+    "heroHeading": "Furniture designed around your space, not the other way round.",
+    "heroBody": "If nothing in the catalogue fits your room exactly, we design and build it from scratch — cabinetry, wardrobes, TV units or anything in between.",
+    "heroCta": "Start a Custom Enquiry",
+    "stepsEyebrow": "How it works",
+    "stepsHeading": "Four steps, start to finish",
+    "step1Title": "Send us your space",
+    "step1Body": "A few photos and rough measurements on WhatsApp is enough to start. Tell us the room and what you need it to do.",
+    "step2Title": "We come back with a plan",
+    "step2Body": "You'll get a layout, finish options and a price before anything is built — no surprises once work starts.",
+    "step3Title": "We build it in Kew",
+    "step3Body": "Every piece is made in our workshop to the exact measurements agreed, not adapted from a standard size.",
+    "step4Title": "Delivery and install",
+    "step4Body": "We deliver and fit the finished piece. Cash on delivery is available on collection or drop-off.",
+    "ctaHeading": "Have a room in mind? Send us a photo."
+  },
+  "galleryPage": {
+    "eyebrow": "Completed work",
+    "heading": "From the workshop",
+    "body": "A selection of finished installations from Gill Furniture's workshop.",
+    "moreOnTiktok": "More on TikTok"
+  },
+  "aboutPage": {
+    "eyebrow": "About Gill Furniture",
+    "heading": "Built in Kew, fitted across Johannesburg.",
+    "body1": "Gill Furniture makes kitchen cabinets, wardrobes and bedroom furniture to order — every piece measured and built for the room it's going into, not adapted from a fixed size.",
+    "body2": "We work directly with customers over WhatsApp from the first photo of a room through to delivery, and offer cash on delivery for finished orders.",
+    "cta": "Talk to us on WhatsApp"
+  },
+  "contactPage": {
+    "eyebrow": "Get in touch",
+    "heading": "Contact Gill Furniture",
+    "body": "The fastest way to get a quote is WhatsApp — send a photo of your space and we'll come back with options.",
+    "sales": "Sales",
+    "enquiries": "Enquiries",
+    "email": "Email",
+    "sendEmail": "Send an email",
+    "location": "Location",
+    "locationNote": "Exact address and map available on request — send us your area on WhatsApp and we'll confirm delivery."
+  },
+  "footer": {
+    "tagline": "Custom-made furniture built in Kew, Johannesburg. Enquire on WhatsApp for a quote, cash on delivery available.",
+    "tiktokLink": "on TikTok",
+    "catalogueHeading": "Catalogue",
+    "siteHeading": "Site",
+    "contactHeading": "Contact",
+    "copyright": "Gill Furniture. This is the only official Gill Furniture website — beware of copycat accounts.",
+    "codNote": "Cash on delivery available"
+  },
+  "products": {
+    "redGlossKitchenUnit": {
+      "name": "Red Gloss Kitchen Unit",
+      "price": "R 1,900",
+      "dimensions": "Compact run — ask us for exact sizing",
+      "description": "A bold red gloss kitchen run with a built-in wine rack and soft-close doors. Shown as built — sizing can be adjusted to your kitchen."
+    },
+    "greyGlossKitchenRange": {
+      "name": "Grey Gloss Kitchen Range",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A full grey gloss kitchen with marble-look countertops, an integrated wine rack and a glass-door display cabinet."
+    },
+    "lightOakKitchenUnits": {
+      "name": "Light Oak Kitchen Units",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "Light oak-finish cabinetry with a dark countertop and a built-in wine rack, finished with slimline handles."
+    },
+    "matteBlackKitchenRange": {
+      "name": "Matte Black Kitchen Range",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A matte black kitchen run with mixed-tone upper cabinets and an integrated wine rack, for a bold contemporary look."
+    },
+    "taupeKitchenPantrySet": {
+      "name": "Taupe Kitchen Pantry Set",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A mirrored pair of tall pantry units with wall cabinets and drawer banks, in a soft taupe finish."
+    },
+    "whiteKitchenPantryUnit": {
+      "name": "White Kitchen Pantry Unit",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A tall white pantry cabinet with adjustable shelving, paired with a wall unit, wine rack and drawer counter."
+    },
+    "creamKitchenUnit": {
+      "name": "Cream Kitchen Unit",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A cream-finish kitchen unit with tall storage, wall cabinets and a drawer bank, finished with black handles."
+    },
+    "fiveDoorWardrobe": {
+      "name": "Five-Door Wardrobe with Drawers",
+      "price": "Price according to size",
+      "dimensions": "Made to fit floor-to-ceiling",
+      "description": "A wide five-door wardrobe with two built-in drawers, finished in a soft taupe tone with chrome handles."
+    },
+    "marbleSlatTvUnit": {
+      "name": "Marble & Wood Slat TV Unit",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A floating TV unit set against a dark marble panel with warm wood slat surrounds and backlighting."
+    },
+    "woodSlatFloatingTvUnit": {
+      "name": "Wood Slat Floating TV Unit",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A floating black TV console beneath a full wood slat feature wall with concealed backlighting."
+    },
+    "marbleTvWallLed": {
+      "name": "Marble TV Wall with LED Accent",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A marble-panel TV wall with blue LED edge lighting and a floating white cabinet below."
+    },
+    "greySlatMarbleTvUnit": {
+      "name": "Grey Slat & Marble TV Unit",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A marble feature panel flanked by grey wood slat cladding, with a floating grey cabinet below."
+    },
+    "bedroomWoodSlatTvUnit": {
+      "name": "Bedroom Wood Slat TV Unit",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A warm wood slat and marble TV wall built for a main bedroom, with a floating tan cabinet below."
+    },
+    "customShelving": {
+      "name": "Custom-Built Kitchen Example",
+      "price": "Enquire for a quote",
+      "dimensions": "Designed around your space",
+      "description": "A fully custom kitchen and cabinetry layout built to a client's brief — every custom order starts with a photo of your space and a conversation about what you need."
+    },
+    "mochaWrappedKitchenSet": {
+      "name": "Mocha Kitchen Set (Ready for Delivery)",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A soft mocha-tone kitchen run with a wine rack and gold-finish handles, shown fresh off the line and wrapped ready for delivery."
+    },
+    "creamPantryKitchenSet": {
+      "name": "Cream Pantry Kitchen Set",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A cream kitchen set with a tall pantry cabinet, wall units and a drawer counter, finished with slim black handles."
+    },
+    "whitePantryWineRackKitchen": {
+      "name": "White Pantry Kitchen with Wine Rack",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A tall white pantry cabinet paired with a wall unit, integrated wine rack and a drawer counter."
+    },
+    "whitePantryOpenShelfKitchen": {
+      "name": "White Pantry Kitchen with Open Shelving",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A white kitchen set combining a shelved pantry cabinet, a wine rack wall unit and open display shelving."
+    },
+    "mirroredTaupeKitchenSuite": {
+      "name": "Mirrored Taupe Kitchen Suite",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A full mirrored kitchen suite in taupe, with matching wall cabinets, tall units and drawer banks on both sides."
+    },
+    "matteBlackKitchenOpenShelving": {
+      "name": "Matte Black Kitchen with Open Shelving",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A large matte black kitchen run with mixed open and closed storage, a built-in wine rack and a glass-look countertop."
+    },
+    "lightOakWideKitchenRun": {
+      "name": "Light Oak Wide Kitchen Run",
+      "price": "Price according to size",
+      "dimensions": "Built to your kitchen's measurements",
+      "description": "A wide light oak kitchen run with tall units on both ends, a wine rack and a dark countertop."
+    },
+    "marbleSlatTvConceptAngle": {
+      "name": "Marble & Slat TV Wall Concept",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A marble panel TV wall flanked by wood-tone slats, with a floating grey cabinet below — a popular starting layout for custom TV walls."
+    },
+    "marbleSlatTvConceptSymmetric": {
+      "name": "Symmetric Marble TV Wall",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A symmetric marble and slat TV wall design with a floating cabinet below, built for a centred room layout."
+    },
+    "waterfallTvOpenShelfUnit": {
+      "name": "Marble TV Wall with Open Shelving",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A blue LED-lit marble TV wall paired with open display shelving and a floating white media console."
+    },
+    "woodPanelSlatTvConsole": {
+      "name": "Wood Panel & Slat TV Console",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A warm wood-panel TV wall with slat cladding and backlighting, set above a long floating black console."
+    },
+    "darkMarbleSlatTvBalcony": {
+      "name": "Dark Marble & Wood Slat TV Wall",
+      "price": "Price according to size",
+      "dimensions": "Sized to your wall and TV",
+      "description": "A dark marble feature panel framed in warm wood slats with backlighting, paired with a floating grey console."
+    }
+  }
+}
